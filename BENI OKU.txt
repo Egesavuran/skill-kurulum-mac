@@ -1,0 +1,25 @@
+SKILL KURULUM MAC
+=================
+
+Bu klasor Claude Code skill'lerini, 13 plugin'i ve video araclarini
+(25 kurgu efekti, Turkce yapay ses, Whisper, FFmpeg) bir Mac'e kurar.
+
+NASIL KURULUR
+1. Zip'i Mac'e at ve ac (cift tikla).
+2. Claude uygulamasini ac, Code sekmesinde bu klasoru sec.
+3. Claude'a sunu yaz:  kur
+4. Claude her seyi kurar ve kontrol eder. Homebrew yoksa bir komut verir;
+   onu Terminal'de sen calistirirsin (Mac sifreni sorar).
+5. Bitince Claude'u kapatip yeniden ac.
+6. context7 icin Claude'a /mcp yaz, context7 > Authenticate ile kendi hesabinla gir.
+
+Claude olmadan elle kurmak icin Terminal'de bu klasore gelip:  bash kur.sh
+
+ICINDEKILER
+- CLAUDE.md   : Claude'un okudugu kurulum talimati
+- kur.sh      : her seyi kuran ve kontrol eden script
+- skills/     : GitHub'da hazir olmayan ya da Mac icin duzeltilen skill'ler
+- (Piper Turkce ses dosyasi kurulumda HuggingFace'ten iner)
+- linkler.txt : kurulan her seyin GitHub linkleri
+
+Not: efekt modelleri (~1 GB) ve gstack pakete konmadi; kurulumda GitHub'dan iner.

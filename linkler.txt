@@ -1,0 +1,88 @@
+LİNKLER — kurulan her şeyin GitHub reposu
+=========================================
+
+SKILL'LER
+- vercel-react-best-practices : https://github.com/vercel-labs/agent-skills
+- gsap-react                  : https://github.com/greensock/gsap-skills
+- react-email                 : https://github.com/resend/react-email
+- find-skills                 : https://github.com/vercel-labs/skills
+- efekt (25 kurgu efekti)     : https://github.com/ugursaricam/claude-kurgu-efektleri
+  (bu klasördeki kopya Windows için düzeltildi; GitHub'dakini değil bunu kurun)
+- scrapling-official          : https://github.com/D4Vinci/Scrapling (repodaki agent-skill klasörü; bu klasördeki kopyada Windows notu var)
+- gstack (70+ iş akışı skill'i) : https://github.com/garrytan/gstack
+- graphify                    : https://github.com/Graphify-Labs/graphify
+
+PLUGIN'LER
+- ponytail (+ review, audit, debt, help, gain) : https://github.com/DietrichGebert/ponytail
+- superpowers                 : https://github.com/obra/superpowers
+- mattpocock-skills           : https://github.com/mattpocock/skills
+- andrej-karpathy-skills      : https://github.com/multica-ai/andrej-karpathy-skills
+- ui-ux-pro-max               : https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- taste-skill                 : https://github.com/Leonxlnx/taste-skill
+- impeccable                  : https://github.com/pbakaus/impeccable
+- hallmark                    : https://github.com/Nutlope/hallmark
+- claude-hud (durum satırı)   : https://github.com/jarrodwatts/claude-hud
+- last30days                  : https://github.com/mvanhorn/last30days-skill
+- context7 (güncel belgeler)  : https://github.com/upstash/context7
+- caveman (kısa cevap modu)   : https://github.com/JuliusBrussee/caveman
+- headroom-skill              : https://github.com/headroomlabs-ai/headroom
+
+TOKEN VE HAFIZA ARAÇLARI
+- rtk (komut çıktısını kısaltır)  : https://github.com/rtk-ai/rtk
+- codegraph (kod haritası, MCP)   : https://github.com/colbymchenry/codegraph
+- headroom (bağlam sıkıştırma)    : https://github.com/headroomlabs-ai/headroom
+- Scrapling (web veri çekme, MCP) : https://github.com/D4Vinci/Scrapling
+
+KURULMAYANLAR (kullanıcı kararı)
+- claude-mem : https://github.com/thedotmack/claude-mem
+- firecrawl  : https://github.com/firecrawl/firecrawl (API anahtarı ister)
+
+EFEKT MODELLERİ
+- U2Net ve BiRefNet indirme adresi (rembg sürümleri) : https://github.com/danielgatis/rembg/releases
+  - U2Net  : https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2net_human_seg.onnx
+  - BiRefNet: https://github.com/danielgatis/rembg/releases/download/v0.0.0/BiRefNet-portrait-epoch_150.onnx
+- U2Net (orijinal proje)    : https://github.com/xuebinqin/U-2-Net
+- BiRefNet (orijinal proje) : https://github.com/ZhengPeng7/BiRefNet
+- YuNet yüz takibi          : https://github.com/opencv/opencv_zoo
+
+EFEKT'İN PYTHON PAKETLERİ
+- numpy                  : https://github.com/numpy/numpy
+- pillow                 : https://github.com/python-pillow/Pillow
+- onnxruntime (CPU, GPU, DirectML) : https://github.com/microsoft/onnxruntime
+- opencv-python-headless : https://github.com/opencv/opencv-python
+
+EFEKT'İN ANİMASYON MOTORU (yeni bilgisayarda zaten var; efekt 0.6.16 sürümünü npx ile kendisi çeker)
+- HyperFrames : https://github.com/heygen-com/hyperframes
+
+YAPAY SES
+- Kokoro (HyperFrames "tts" komutu, İngilizce vb.) : https://github.com/thewh1teagle/kokoro-onnx
+- Kokoro modeli (orijinal proje)                   : https://github.com/hexgrad/kokoro
+- soundfile                                        : https://github.com/bastibe/python-soundfile
+- Piper (Türkçe ses)                               : https://github.com/OHF-Voice/piper1-gpl
+- Piper Türkçe ses dosyası (tr_TR-dfki-medium)     : https://huggingface.co/rhasspy/piper-voices/tree/main/tr/tr_TR/dfki/medium
+  (bu klasörde de var: araclar\piper-ses)
+- turkce-ses skill'i : GitHub reposu yok; bu klasörde hazır (skills\turkce-ses)
+
+VİDEO KURGU ARAÇLARI (global Python)
+- demucs (konuşmayı müzikten ayırma) : https://github.com/adefossez/demucs
+  (eski adresi: https://github.com/facebookresearch/demucs)
+- htdemucs_ft modeli                 : https://huggingface.co/adefossez/HTDemucs-ft
+- scipy                              : https://github.com/scipy/scipy
+- fonttools                          : https://github.com/fonttools/fonttools
+- brotli                             : https://github.com/google/brotli
+- pillow ve opencv                   : yukarıda (EFEKT'İN PYTHON PAKETLERİ)
+
+VİDEO İNDİRME
+- yt-dlp : https://github.com/yt-dlp/yt-dlp
+- Klip   : GitHub reposu yok; bu klasörde hazır (araclar\Klip). İçinde yt-dlp, ffmpeg ve Node.js gömülü.
+
+ÖN KOŞULLAR (yoksa kur.ps1 winget ile kurar)
+- Git     : https://github.com/git/git
+- Node.js : https://github.com/nodejs/node
+- Python  : https://github.com/python/cpython
+- uv      : https://github.com/astral-sh/uv (graphify ve headroom'u kurar)
+- Bun     : https://github.com/oven-sh/bun (gstack'in tarayıcı aracını derler)
+
+ARAÇ
+- skills CLI (npx skills) : https://github.com/vercel-labs/skills
+- Paket hatırlatma hook'u : GitHub reposu yok; bu klasörde hazır (ayarlar\hooks\paket-hatirlat.py)
